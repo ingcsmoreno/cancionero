@@ -1,0 +1,105 @@
+{
+    // Includes. These are processed first, before the rest of
+    // the config file.
+    //
+    // "include" takes a list of either filenames or preset names.
+    "include" : [ "modern1" ],
+    // General settings, to be changed by configs and command line.
+    "settings" : {
+        "columns": 2,
+        "transcode" : "latin"
+    },
+    "pdf" : {
+        // PDF file to add as front matter.
+        "even-odd-pages" : 1,
+        "pagealign-songs" : 0,
+        "sort-pages" : "compact",
+        "front-matter" : "portada/portada.pdf",
+        "fonts" : {
+            "chord": {
+                "color" : "blue"
+            },
+            "label": {
+                "color" : "red",
+                "size"  : "8"
+            }
+        },
+        "formats" : {
+            // The first page of a song has:
+            "title" : {
+                // Title and subtitle.
+                "title"     : [ "", "%{title}", "" ],
+                "subtitle"  : [ "%{capo|capo: %{}}", "%{subtitle}", "%{key_actual|tono: %{key_actual}}" ],
+                // Footer with page number.
+                "footer"    : [ "%{time|(%{})}", "%{artist} - %{year}", "%{page}" ]
+            },
+            "first" : {
+                "subtitle"  : [ "%{capo|capo: %{}}", "%{subtitle}", "%{key_actual|tono: %{key_actual}}" ],
+                // Footer with page number.
+                "footer"    : [ "%{time|(%{})}", "%{artist} - %{year}", "%{page}" ]
+            }
+        },
+        "marginleft"   :  28,
+        "marginright"  :  28,
+        "chorus" : {
+            "indent"     :  1,
+            "tag" : "Chorus",
+            // Recall style: Print the tag using the type.
+            // Alternatively quote the lines of the preceding chorus.
+            "recall" : {
+                "choruslike" : false,
+                "tag"   : "Estribillo",
+                "type"  : "comment_italic",
+                "quote" : true
+            },
+            // Chorus side bar.
+            // Suppress by setting offset and/or width to zero.
+            "bar" : {
+                "offset" :  3,
+                "width"  :  1,
+                "color"  : "foreground"
+            },
+        }
+
+    },
+    // Table of contents.
+    "contents" : [
+        { "fields"   : [ "sorttitle" ],
+          "label"    : "Índice",
+          "line"     : "%{title} %{time|(%{})}",
+          "pageno"   : "%{page}",
+          "fold"     : false,
+          "omit"     : false,
+          "template" : "stdtoc"
+        },
+        { "fields"   : [ "songindex" ],
+            "label"    : "Índice por Género",
+            "line"     : "%{time} - %{title}",
+            "pageno"   : "%{page}",
+            "fold"     : true,
+            "omit"     : false,
+            "template" : "stdtoc"
+        }
+        ],
+    
+    "chords": [
+        // Referencia: https://github.com/ChordPro/chordpro/blob/master/lib/ChordPro/res/config/guitar.json
+        // "baselabelofset"  : 1,
+        { "name" : "F#"   , "base" :  1, "baselabelofset"  : 1, "frets" : [  2,  4,  4,  3,  2,  2 ], "fingers" : [  1,  4,  3,  2,  1,  1 ] },
+        { "name" : "F#m"  , "base" :  1, "baselabelofset"  : 1, "frets" : [  2,  4,  4,  2,  2,  2 ], "fingers" : [  1,  4,  3,  1,  1,  1 ] },
+        { "name" : "F"    , "base" :  1, "baselabelofset"  : 1, "frets" : [  1,  3,  3,  2,  1,  1 ], "fingers" : [  1,  4,  3,  2,  1,  1 ] },
+        { "name" : "G#"   , "base" :  4, "baselabelofset"  : 1, "frets" : [  1,  3,  3,  2,  1,  1 ], "fingers" : [  1,  4,  3,  2,  1,  1 ] },
+        { "name" : "E7"   , "base" :  1, "frets" : [  0,  2,  0,  1,  0,  0 ] },
+        { "name" : "C"    , "base" :  1, "frets" : [ -1,  3,  2,  0,  1,  0 ] , "format" : "Do+"},
+        { "name" : "Cg"   , "base" :  1, "frets" : [ -1,  3,  2,  0,  3,  3 ] , "format" : "Do+9"},
+        { "name" : "Fg"   , "base" :  1, "frets" : [ -1, -1,  3,  2,  3,  3 ] , "format" : "Fa+9"},
+        { "name" : "D"    , "base" :  1, "frets" : [ -1, -1,  0,  2,  3,  2 ] , "format" : "Re+"},
+        { "name" : "D#+"   , "base" :  6, "frets" : [ -1, -1,  2,  2,  2,  0 ] , "format" : "Re#+"},
+        { "name" : "E"    , "base" :  1, "frets" : [  0,  2,  2,  1,  0,  0 ] , "format" : "Mi+"},
+        { "name" : "G"    , "base" :  1, "frets" : [  3,  2,  0,  0,  3,  3 ] , "format" : "Sol+"},
+        { "name" : "G2"   , "base" :  3, "frets" : [  1,  3,  3,  2,  1,  1 ] , "format" : "Sol+", "baselabelofset"  : 1,  "fingers" : [  1,  4,  3,  2,  1,  1 ] },
+        { "name" : "A"    , "base" :  1, "frets" : [ -1,  0,  2,  2,  2,  0 ] , "format" : "La+" },
+        { "name" : "A#+"  , "base" :  6, "baselabelofset"  : 1, "frets" : [  1,  3,  3,  2,  1,  1 ], "fingers" : [  1,  4,  3,  2,  1,  1 ] },
+        { "name" : "B"    , "base" :  1, "frets" : [ -1,  2,  4,  4,  4,  2 ] , "format" : "Si+"}
+    ]
+}

@@ -1,0 +1,736 @@
+Config[0]: <builtin>
+Config[1]: /usr/local/share/perl/5.40.1/ChordPro/res/config/guitar.json
+Config[2]: /usr/local/share/perl/5.40.1/ChordPro/res/config/modern1.json
+Config[3]: /usr/local/share/perl/5.40.1/ChordPro/res/config/ukulele.json
+Config[4]: config-ukelele.json
+Invalid chord in config: : 6 strings
+Invalid chord in config: : 6 strings
+Invalid chord in config: : 6 strings
+Invalid chord in config: : 6 strings
+Invalid chord in config: : 6 strings
+Invalid chord in config: : 6 strings
+Invalid chord in config: : 6 strings
+Invalid chord in config: : 6 strings
+Invalid chord in config: : 6 strings
+Invalid chord in config: : 6 strings
+Invalid chord in config: : 6 strings
+Invalid chord in config: : 6 strings
+Progress[Parsing]: 1/40 - ./blus/la-bifurcada.cho
+Processing song ./blus/la-bifurcada.cho...
+Parsers at start of ./blus/la-bifurcada.cho: *common
+Got transcoder for latin
+"./blus/la-bifurcada.cho", line 18, Cannot parse/transcode chord "-"
+	[-]Mientras hac[Dm][↓]és la valija, escuchá esta canción
+"./blus/la-bifurcada.cho", line 18, Unknown chord: "-"
+	[-]Mientras hac[Dm][↓]és la valija, escuchá esta canción
+"./blus/la-bifurcada.cho", line 18, Cannot parse/transcode chord "↓"
+	[-]Mientras hac[Dm][↓]és la valija, escuchá esta canción
+"./blus/la-bifurcada.cho", line 18, Unknown chord: "↓"
+	[-]Mientras hac[Dm][↓]és la valija, escuchá esta canción
+"./blus/la-bifurcada.cho", line 41, Cannot parse/transcode chord "↑↓"
+	| B ↑↓ . B ↑↓ . B ↑↓ . ↑ ↑↓ |
+"./blus/la-bifurcada.cho", line 41, Unknown chord: "↑↓"
+	| B ↑↓ . B ↑↓ . B ↑↓ . ↑ ↑↓ |
+"./blus/la-bifurcada.cho", line 41, Cannot parse/transcode chord "↑↓"
+	| B ↑↓ . B ↑↓ . B ↑↓ . ↑ ↑↓ |
+"./blus/la-bifurcada.cho", line 41, Cannot parse/transcode chord "↑↓"
+	| B ↑↓ . B ↑↓ . B ↑↓ . ↑ ↑↓ |
+"./blus/la-bifurcada.cho", line 41, Cannot parse/transcode chord "↑"
+	| B ↑↓ . B ↑↓ . B ↑↓ . ↑ ↑↓ |
+"./blus/la-bifurcada.cho", line 41, Unknown chord: "↑"
+	| B ↑↓ . B ↑↓ . B ↑↓ . ↑ ↑↓ |
+"./blus/la-bifurcada.cho", line 41, Cannot parse/transcode chord "↑↓"
+	| B ↑↓ . B ↑↓ . B ↑↓ . ↑ ↑↓ |
+Processed song...
+"./blus/la-bifurcada.cho": No chord diagram defined for "-", "↓", "↑↓" and "↑" (skipped)
+Progress[Parsing]: 2/40 - ./chacareras/chacarera-del-rancho.cho
+Processing song ./chacareras/chacarera-del-rancho.cho...
+Parsers at start of ./chacareras/chacarera-del-rancho.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 3/40 - ./chacareras/del-norte-cordobes.cho
+Processing song ./chacareras/del-norte-cordobes.cho...
+Parsers at start of ./chacareras/del-norte-cordobes.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 4/40 - ./chacareras/entre-a-mi-pago-sin-golpear.cho
+Processing song ./chacareras/entre-a-mi-pago-sin-golpear.cho...
+Parsers at start of ./chacareras/entre-a-mi-pago-sin-golpear.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 5/40 - ./chacareras/juan-de-la-calle.cho
+Processing song ./chacareras/juan-de-la-calle.cho...
+Parsers at start of ./chacareras/juan-de-la-calle.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 6/40 - ./chacareras/la-pucha-con-el-hombre.cho
+Processing song ./chacareras/la-pucha-con-el-hombre.cho...
+Parsers at start of ./chacareras/la-pucha-con-el-hombre.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 7/40 - ./chacareras/marca-borrada.cho
+Processing song ./chacareras/marca-borrada.cho...
+Parsers at start of ./chacareras/marca-borrada.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 8/40 - ./chamame/eterno-amor.cho
+Processing song ./chamame/eterno-amor.cho...
+Parsers at start of ./chamame/eterno-amor.cho: *common latin
+Got transcoder for latin
+"./chamame/eterno-amor.cho", line 12, Too few cells for grid content
+	|: C . C . F . F . G . F . C . G . G . :|
+Processed song...
+Progress[Parsing]: 9/40 - ./chamame/kilometro-11.cho
+Processing song ./chamame/kilometro-11.cho...
+Parsers at start of ./chamame/kilometro-11.cho: *common latin
+Got transcoder for latin
+"./chamame/kilometro-11.cho", line 42, Unknown chord: La#
+	{c: Luego del [A#] tocar la ultima parte del rasguido}
+Processed song...
+"./chamame/kilometro-11.cho": No chord diagram defined for "La#" (skipped)
+Progress[Parsing]: 10/40 - ./chamame/merceditas.cho
+Processing song ./chamame/merceditas.cho...
+Parsers at start of ./chamame/merceditas.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 11/40 - ./chamame/oracion-del-remanso.cho
+Processing song ./chamame/oracion-del-remanso.cho...
+Parsers at start of ./chamame/oracion-del-remanso.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 12/40 - ./cuecas/60-granaderos.cho
+Processing song ./cuecas/60-granaderos.cho...
+Parsers at start of ./cuecas/60-granaderos.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 13/40 - ./escondidos/adios-que-te-vaya-bien.cho
+Processing song ./escondidos/adios-que-te-vaya-bien.cho...
+Parsers at start of ./escondidos/adios-que-te-vaya-bien.cho: *common latin
+Got transcoder for latin
+"./escondidos/adios-que-te-vaya-bien.cho", line 26, Unknown chord: Fa#m
+	Y [A]si alguna v[D]ez te vue[E]lvo a hall[F#m]ar
+Processed song...
+"./escondidos/adios-que-te-vaya-bien.cho": No chord diagram defined for "Fa#m" (skipped)
+Progress[Parsing]: 14/40 - ./gatos/el-explicado.cho
+Processing song ./gatos/el-explicado.cho...
+Parsers at start of ./gatos/el-explicado.cho: *common latin
+Got transcoder for latin
+"./gatos/el-explicado.cho", line 11, Unknown chord: Fa#
+	[E]La[F#]lala[G#]lalarai lai la[A]rá
+"./gatos/el-explicado.cho", line 11, Unknown chord: Sol#
+	[E]La[F#]lala[G#]lalarai lai la[A]rá
+Processed song...
+"./gatos/el-explicado.cho": No chord diagram defined for "Fa#" and "Sol#" (skipped)
+Progress[Parsing]: 15/40 - ./gatos/gatito-tercer-milenio.cho
+Processing song ./gatos/gatito-tercer-milenio.cho...
+Parsers at start of ./gatos/gatito-tercer-milenio.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 16/40 - ./gatos/mataco-diaz.cho
+Processing song ./gatos/mataco-diaz.cho...
+Parsers at start of ./gatos/mataco-diaz.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 17/40 - ./hayno/el-diablo-de-humauaca.cho
+Processing song ./hayno/el-diablo-de-humauaca.cho...
+Parsers at start of ./hayno/el-diablo-de-humauaca.cho: *common latin
+Got transcoder for latin
+"./hayno/el-diablo-de-humauaca.cho", line 22, Cannot parse/transcode chord "↓"
+	E[G]n mi que[G]na hay un gu[A]ali[↓]cho[G]
+"./hayno/el-diablo-de-humauaca.cho", line 22, Unknown chord: "↓"
+	E[G]n mi que[G]na hay un gu[A]ali[↓]cho[G]
+"./hayno/el-diablo-de-humauaca.cho", line 27, Cannot parse/transcode chord "↓"
+	E[G]n la no[G]che de tus [A]ojos[↓][G]
+"./hayno/el-diablo-de-humauaca.cho", line 67, Cannot parse/transcode chord "↓"
+	En la no[G]che de tus [A]ojos[↓][G]
+"./hayno/el-diablo-de-humauaca.cho", line 68, Cannot parse/transcode chord "S7"
+	So[G]y solo el [B7]ángel d[B7]el buen am[Em]or[B7][Em][S7][→][Em][↓3]
+"./hayno/el-diablo-de-humauaca.cho", line 68, Unknown chord: "S7"
+	So[G]y solo el [B7]ángel d[B7]el buen am[Em]or[B7][Em][S7][→][Em][↓3]
+"./hayno/el-diablo-de-humauaca.cho", line 68, Cannot parse/transcode chord "→"
+	So[G]y solo el [B7]ángel d[B7]el buen am[Em]or[B7][Em][S7][→][Em][↓3]
+"./hayno/el-diablo-de-humauaca.cho", line 68, Unknown chord: "→"
+	So[G]y solo el [B7]ángel d[B7]el buen am[Em]or[B7][Em][S7][→][Em][↓3]
+"./hayno/el-diablo-de-humauaca.cho", line 68, Cannot parse/transcode chord "↓3"
+	So[G]y solo el [B7]ángel d[B7]el buen am[Em]or[B7][Em][S7][→][Em][↓3]
+"./hayno/el-diablo-de-humauaca.cho", line 68, Unknown chord: "↓3"
+	So[G]y solo el [B7]ángel d[B7]el buen am[Em]or[B7][Em][S7][→][Em][↓3]
+Processed song...
+"./hayno/el-diablo-de-humauaca.cho": No chord diagram defined for "→", "S7", "↓" and "↓3" (skipped)
+Progress[Parsing]: 18/40 - ./misa/alma-misionera.cho
+Processing song ./misa/alma-misionera.cho...
+Parsers at start of ./misa/alma-misionera.cho: *common latin
+Got transcoder for latin
+"./misa/alma-misionera.cho", line 10, Cannot parse/transcode chord "---"
+	de[Cg]sgaste años en m[D]í[---]
+"./misa/alma-misionera.cho", line 10, Unknown chord: "---"
+	de[Cg]sgaste años en m[D]í[---]
+"./misa/alma-misionera.cho", line 17, Cannot parse/transcode chord "---"
+	n[Em]ecesiten Tus pala[Cg]bras necesit[G]en,[---]
+"./misa/alma-misionera.cho", line 21, Cannot parse/transcode chord "---"
+	por no sab[D]er de Ti[G][---]
+"./misa/alma-misionera.cho", line 26, Cannot parse/transcode chord "---"
+	lo [Cg]hermoso que es Tu am[D]or[---]
+"./misa/alma-misionera.cho", line 36, Cannot parse/transcode chord "---"
+	Tu gr[Cg]andeza, Señ[D]or[---]
+"./misa/alma-misionera.cho", line 42, Cannot parse/transcode chord "---"
+	Simpl[G]emente, por no sab[D]er de Ti[G][---]
+Processed song...
+"./misa/alma-misionera.cho": No chord diagram defined for "---" (skipped)
+Progress[Parsing]: 19/40 - ./misa/rendid-a-yahve.cho
+Processing song ./misa/rendid-a-yahve.cho...
+Parsers at start of ./misa/rendid-a-yahve.cho: *common latin
+Got transcoder for latin
+"./misa/rendid-a-yahve.cho", line 12, Cannot parse/transcode chord "-->"
+	Y ador[G]adle en[-->] su [D]santo esplend[G]or
+"./misa/rendid-a-yahve.cho", line 12, Unknown chord: "-->"
+	Y ador[G]adle en[-->] su [D]santo esplend[G]or
+"./misa/rendid-a-yahve.cho", line 29, Cannot parse/transcode chord "-->"
+	Yahvé bend[G]ice a [-->]su pu[D]eblo con p[G]az
+Processed song...
+"./misa/rendid-a-yahve.cho": No chord diagram defined for "-->" (skipped)
+Progress[Parsing]: 20/40 - ./rock/arde-la-ciudad.cho
+Processing song ./rock/arde-la-ciudad.cho...
+Parsers at start of ./rock/arde-la-ciudad.cho: *common latin
+Got transcoder for latin
+"./rock/arde-la-ciudad.cho", line 16, Cannot parse/transcode chord "x2"
+	[Dm][x2]Pero tu estrella no está m[G x2]ás... [↓ 1 2 3]
+"./rock/arde-la-ciudad.cho", line 16, Unknown chord: "x2"
+	[Dm][x2]Pero tu estrella no está m[G x2]ás... [↓ 1 2 3]
+"./rock/arde-la-ciudad.cho", line 16, Cannot parse/transcode chord "↓ 1 2 3"
+	[Dm][x2]Pero tu estrella no está m[G x2]ás... [↓ 1 2 3]
+"./rock/arde-la-ciudad.cho", line 16, Unknown chord: "↓ 1 2 3"
+	[Dm][x2]Pero tu estrella no está m[G x2]ás... [↓ 1 2 3]
+"./rock/arde-la-ciudad.cho", line 17, Cannot parse/transcode chord "x2"
+	[Dm][x2]Se la llevó la maña[G x2]na.. [↓]
+"./rock/arde-la-ciudad.cho", line 17, Cannot parse/transcode chord "↓"
+	[Dm][x2]Se la llevó la maña[G x2]na.. [↓]
+"./rock/arde-la-ciudad.cho", line 17, Unknown chord: "↓"
+	[Dm][x2]Se la llevó la maña[G x2]na.. [↓]
+"./rock/arde-la-ciudad.cho", line 33, Cannot parse/transcode chord "x2"
+	[Dm][x2]Y es una fiesta el bodeg[G x2]ón[↓]
+"./rock/arde-la-ciudad.cho", line 33, Cannot parse/transcode chord "↓"
+	[Dm][x2]Y es una fiesta el bodeg[G x2]ón[↓]
+"./rock/arde-la-ciudad.cho", line 34, Cannot parse/transcode chord "x2"
+	[Dm][x2]donde se junta la hincha[G x2]da...[↓]
+"./rock/arde-la-ciudad.cho", line 34, Cannot parse/transcode chord "↓"
+	[Dm][x2]donde se junta la hincha[G x2]da...[↓]
+"./rock/arde-la-ciudad.cho", line 53, Cannot parse/transcode chord "x2"
+	[Dm][x2]Y es una fiesta el bodeg[G x2]ón[↓]
+"./rock/arde-la-ciudad.cho", line 53, Cannot parse/transcode chord "↓"
+	[Dm][x2]Y es una fiesta el bodeg[G x2]ón[↓]
+"./rock/arde-la-ciudad.cho", line 54, Cannot parse/transcode chord "x2"
+	[Dm][x2]donde se junta la hincha[G x2]da...[↓]
+"./rock/arde-la-ciudad.cho", line 54, Cannot parse/transcode chord "↓"
+	[Dm][x2]donde se junta la hincha[G x2]da...[↓]
+"./rock/arde-la-ciudad.cho", line 64, Cannot parse/transcode chord "↓"
+	[Cg]mires donde mi[G]res ella[F x2] esta ahí. [Cg][↓]
+Processed song...
+"./rock/arde-la-ciudad.cho": No chord diagram defined for "x2", "↓" and "↓ 1 2 3" (skipped)
+Progress[Parsing]: 21/40 - ./rock/cancion-para-mi-muerte.cho
+Processing song ./rock/cancion-para-mi-muerte.cho...
+Parsers at start of ./rock/cancion-para-mi-muerte.cho: *common latin
+Got transcoder for latin
+"./rock/cancion-para-mi-muerte.cho", line 16, Cannot parse/transcode chord ">"
+	En cast[Am]illos[>] de crist[D]al
+"./rock/cancion-para-mi-muerte.cho", line 16, Unknown chord: ">"
+	En cast[Am]illos[>] de crist[D]al
+"./rock/cancion-para-mi-muerte.cho", line 22, Cannot parse/transcode chord ">"
+	Como p[Am]ompas[>] de jab[D]ón
+"./rock/cancion-para-mi-muerte.cho", line 25, Cannot parse/transcode chord ">"
+	Te encontr[Bm]are una[>] mañ[Em]ana
+"./rock/cancion-para-mi-muerte.cho", line 26, Cannot parse/transcode chord ">"
+	Dentro d[Bm]e mi [>]habitaci[Em]ón
+"./rock/cancion-para-mi-muerte.cho", line 27, Cannot parse/transcode chord ">"
+	Y prep[Cm]ararás [>]la c[D]ama para d[G]os[G]
+"./rock/cancion-para-mi-muerte.cho", line 33, Cannot parse/transcode chord ">"
+	Sin dart[Am]e [>]cuenta quiz[D]ás
+"./rock/cancion-para-mi-muerte.cho", line 38, Cannot parse/transcode chord ">"
+	Pero s[Am]e fueron[>] igu[D]al
+"./rock/cancion-para-mi-muerte.cho", line 48, Cannot parse/transcode chord ">"
+	Te encontr[Bm]are una[>] mañ[Em]ana
+"./rock/cancion-para-mi-muerte.cho", line 49, Cannot parse/transcode chord ">"
+	Dentro d[Bm]e mi [>]habitaci[Em]ón
+"./rock/cancion-para-mi-muerte.cho", line 50, Cannot parse/transcode chord ">"
+	Y prep[Cm]ararás [>]la c[D]ama para d[G]os
+"./rock/cancion-para-mi-muerte.cho", line 60, Cannot parse/transcode chord ">"
+	También t[Am]u num[>]eraci[D]ón
+"./rock/cancion-para-mi-muerte.cho", line 65, Cannot parse/transcode chord ">"
+	Solo m[Am]e quiero[>] arregl[D]ar
+"./rock/cancion-para-mi-muerte.cho", line 68, Cannot parse/transcode chord ">"
+	Te encontr[Bm]are una[>] mañ[Em]ana
+"./rock/cancion-para-mi-muerte.cho", line 69, Cannot parse/transcode chord ">"
+	Dentro d[Bm]e mi [>]habitaci[Em]ón
+"./rock/cancion-para-mi-muerte.cho", line 70, Cannot parse/transcode chord ">"
+	Y prep[Cm]ararás [>]la c[D]ama para d[G]os[G]
+Processed song...
+"./rock/cancion-para-mi-muerte.cho": No chord diagram defined for ">" (skipped)
+Progress[Parsing]: 22/40 - ./rock/el-che-y-los-rollingstones.cho
+Processing song ./rock/el-che-y-los-rollingstones.cho...
+Parsers at start of ./rock/el-che-y-los-rollingstones.cho: *common latin
+Got transcoder for latin
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Processed song...
+Progress[Parsing]: 23/40 - ./rock/el-fantasma-de-canterville.cho
+Processing song ./rock/el-fantasma-de-canterville.cho...
+Parsers at start of ./rock/el-fantasma-de-canterville.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 24/40 - ./rock/en-el-muelle-de-san-blas.cho
+Processing song ./rock/en-el-muelle-de-san-blas.cho...
+Parsers at start of ./rock/en-el-muelle-de-san-blas.cho: *common latin
+Got transcoder for latin
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+"./rock/en-el-muelle-de-san-blas.cho", line 12, Cannot parse/transcode chord ">"
+	|: Em . A . D . G . > F# . :|
+"./rock/en-el-muelle-de-san-blas.cho", line 12, Unknown chord: ">"
+	|: Em . A . D . G . > F# . :|
+"./rock/en-el-muelle-de-san-blas.cho", line 12, Unknown chord: Fa#
+	|: Em . A . D . G . > F# . :|
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+"./rock/en-el-muelle-de-san-blas.cho", line 16, Cannot parse/transcode chord ">"
+	Él partió en un b[D]arco en el muelle de San Bl[G]as[>][F#]
+Cannot transpose Mim
+Cannot transpose Mim
+"./rock/en-el-muelle-de-san-blas.cho", line 18, Cannot parse/transcode chord ">"
+	Y, empapada en ll[D]anto, ella juró que esperar[G]ía[>][F#]
+Cannot transpose Mim
+Cannot transpose Mim
+"./rock/en-el-muelle-de-san-blas.cho", line 21, Cannot parse/transcode chord ">"
+	Y siempre ella est[D]aba en el muelle, esperand[G]o[>][F#]
+Cannot transpose Mim
+Cannot transpose Mim
+"./rock/en-el-muelle-de-san-blas.cho", line 23, Cannot parse/transcode chord ">"
+	Se anidaron en su p[D]elo y en sus labi[G]os[>][F#]
+Cannot transpose Mim
+"./rock/en-el-muelle-de-san-blas.cho", line 25, Cannot parse/transcode chord ">"
+	[Em][A][D][G][>][F#]
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+"./rock/en-el-muelle-de-san-blas.cho", line 29, Cannot parse/transcode chord ">"
+	Y por si él volvi[D]era, no se fuera a equivoc[G]ar[>][F#]
+Cannot transpose Mim
+Cannot transpose Mim
+"./rock/en-el-muelle-de-san-blas.cho", line 31, Cannot parse/transcode chord ">"
+	Su ropaje, su trist[D]eza y su ilusi[G]ón[>][F#]
+Cannot transpose Mim
+Cannot transpose Mim
+"./rock/en-el-muelle-de-san-blas.cho", line 34, Cannot parse/transcode chord ">"
+	Y sus ojos se le llen[D]aron de am[G]aneceres[>][F#]
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+"./rock/en-el-muelle-de-san-blas.cho", line 51, Cannot parse/transcode chord ">"
+	Pero ningún b[D]arco a su amor le devolv[G]ía[>][F#]
+Cannot transpose Mim
+Cannot transpose Mim
+"./rock/en-el-muelle-de-san-blas.cho", line 53, Cannot parse/transcode chord ">"
+	Le decían la l[D]oca del muelle de San Bl[G]as[>][F#]
+Cannot transpose Mim
+Cannot transpose Mim
+"./rock/en-el-muelle-de-san-blas.cho", line 56, Cannot parse/transcode chord ">"
+	La intentaron tr[D]asladar al m[G]anicomio[>][F#]
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Processed song...
+"./rock/en-el-muelle-de-san-blas.cho": No chord diagram defined for ">" and "Fa#" (skipped)
+Progress[Parsing]: 25/40 - ./rock/loco-un-poco.cho
+Processing song ./rock/loco-un-poco.cho...
+Parsers at start of ./rock/loco-un-poco.cho: *common latin
+Got transcoder for latin
+"./rock/loco-un-poco.cho", line 32, Cannot parse/transcode chord "↑↓"
+	| ↑↓ . |
+"./rock/loco-un-poco.cho", line 32, Unknown chord: "↑↓"
+	| ↑↓ . |
+Processed song...
+"./rock/loco-un-poco.cho": No chord diagram defined for "↑↓" (skipped)
+Progress[Parsing]: 26/40 - ./rock/me-gusta.cho
+Processing song ./rock/me-gusta.cho...
+Parsers at start of ./rock/me-gusta.cho: *common latin
+Got transcoder for latin
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+"./rock/me-gusta.cho", line 39, Cannot parse/transcode chord "↓"
+	[G]Si[↓] pud[D]ie[↓]ra herir [G]tu[↓] cuerp[D]o [↓]de amor
+"./rock/me-gusta.cho", line 39, Unknown chord: "↓"
+	[G]Si[↓] pud[D]ie[↓]ra herir [G]tu[↓] cuerp[D]o [↓]de amor
+"./rock/me-gusta.cho", line 39, Cannot parse/transcode chord "↓"
+	[G]Si[↓] pud[D]ie[↓]ra herir [G]tu[↓] cuerp[D]o [↓]de amor
+"./rock/me-gusta.cho", line 39, Cannot parse/transcode chord "↓"
+	[G]Si[↓] pud[D]ie[↓]ra herir [G]tu[↓] cuerp[D]o [↓]de amor
+"./rock/me-gusta.cho", line 39, Cannot parse/transcode chord "↓"
+	[G]Si[↓] pud[D]ie[↓]ra herir [G]tu[↓] cuerp[D]o [↓]de amor
+Cannot transpose La
+"./rock/me-gusta.cho", line 40, Cannot parse/transcode chord "↓"
+	[Bm][↓]Lo estoy medit[F][↓]ando[F][↓]
+"./rock/me-gusta.cho", line 40, Cannot parse/transcode chord "↓"
+	[Bm][↓]Lo estoy medit[F][↓]ando[F][↓]
+"./rock/me-gusta.cho", line 40, Cannot parse/transcode chord "↓"
+	[Bm][↓]Lo estoy medit[F][↓]ando[F][↓]
+Cannot transpose La
+"./rock/me-gusta.cho", line 41, Cannot parse/transcode chord "↓"
+	[F][↓]No habría nada m[D]ejor
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Processed song...
+"./rock/me-gusta.cho": No chord diagram defined for "↓" (skipped)
+Progress[Parsing]: 27/40 - ./rock/pasos-al-costado.cho
+Processing song ./rock/pasos-al-costado.cho...
+Parsers at start of ./rock/pasos-al-costado.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 28/40 - ./rock/tengo.cho
+Processing song ./rock/tengo.cho...
+Parsers at start of ./rock/tengo.cho: *common latin
+Got transcoder for latin
+"./rock/tengo.cho", line 10, Unknown chord: La#
+	Que [A#]te puedo regal[G]ar
+"./rock/tengo.cho", line 18, Unknown chord: Re#+
+	Seran los di[D#+]as mas felices
+"./rock/tengo.cho", line 19, Unknown chord: Sol#
+	Que pu[G#]edas tu viv[A#+]ir
+"./rock/tengo.cho", line 19, Unknown chord: La#+
+	Que pu[G#]edas tu viv[A#+]ir
+Processed song...
+"./rock/tengo.cho": No chord diagram defined for "La#+", "Sol#", "La#" and "Re#+" (skipped)
+Progress[Parsing]: 29/40 - ./vals/alma-corazon-y-vida.cho
+Processing song ./vals/alma-corazon-y-vida.cho...
+Parsers at start of ./vals/alma-corazon-y-vida.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 30/40 - ./villancicos/burrito-sabanero.cho
+Processing song ./villancicos/burrito-sabanero.cho...
+Parsers at start of ./villancicos/burrito-sabanero.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 31/40 - ./villancicos/la-peregrinación.cho
+Processing song ./villancicos/la-peregrinación.cho...
+Parsers at start of ./villancicos/la-peregrinación.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 32/40 - ./villancicos/los-peces-en-el-rio.cho
+Processing song ./villancicos/los-peces-en-el-rio.cho...
+Parsers at start of ./villancicos/los-peces-en-el-rio.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 33/40 - ./villancicos/los-reyes-magos.cho
+Processing song ./villancicos/los-reyes-magos.cho...
+Parsers at start of ./villancicos/los-reyes-magos.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 34/40 - ./villancicos/noche-de-paz.cho
+Processing song ./villancicos/noche-de-paz.cho...
+Parsers at start of ./villancicos/noche-de-paz.cho: *common latin
+Got transcoder for latin
+"./villancicos/noche-de-paz.cho", line 35, Invalid chord definition: La* frets x 0 2 2 >>> 0 <<< 0
+	{chord: La* frets x 0 2 2 0 0 }
+Processed song...
+Progress[Parsing]: 35/40 - ./villancicos/pastor-de-pastores.cho
+Processing song ./villancicos/pastor-de-pastores.cho...
+Parsers at start of ./villancicos/pastor-de-pastores.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 36/40 - ./zambas/gaucho-guerrero.cho
+Processing song ./zambas/gaucho-guerrero.cho...
+Parsers at start of ./zambas/gaucho-guerrero.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 37/40 - ./zambas/luna-cautiva.cho
+Processing song ./zambas/luna-cautiva.cho...
+Parsers at start of ./zambas/luna-cautiva.cho: *common latin
+Got transcoder for latin
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Processed song...
+Progress[Parsing]: 38/40 - ./zambas/zamba-de-mi-esperanza.cho
+Processing song ./zambas/zamba-de-mi-esperanza.cho...
+Parsers at start of ./zambas/zamba-de-mi-esperanza.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 39/40 - ./zz_ejercicios/arplegios.cho
+Processing song ./zz_ejercicios/arplegios.cho...
+Parsers at start of ./zz_ejercicios/arplegios.cho: *common latin
+Got transcoder for latin
+Processed song...
+Progress[Parsing]: 40/40 - ./zz_ejercicios/rasgueo.cho
+Processing song ./zz_ejercicios/rasgueo.cho...
+Parsers at start of ./zz_ejercicios/rasgueo.cho: *common latin
+Got transcoder for latin
+Processed song...
+Generating PDF build/cancionero-ukelele.pdf...
+Progress[PDF]: 1/40 - La Bifurcada
+Progress[PDF]: 2/40 - Del Rancho
+Progress[PDF]: 3/40 - Del Norte Cordobés (SA)
+Progress[PDF]: 4/40 - Entre a mi Pago sin Golpear (SA)
+Progress[PDF]: 5/40 - Juan de la Calle (SA)
+Progress[PDF]: 6/40 - La Pucha con el Hombre
+Progress[PDF]: 7/40 - Marca Borrada (SA)
+Progress[PDF]: 8/40 - Eterno Amor
+Progress[PDF]: 9/40 - Kilómetro 11
+Progress[PDF]: 10/40 - Merceditas
+Progress[PDF]: 11/40 - Oración del Remanso
+Progress[PDF]: 12/40 - Los 60 Granaderos (SA)
+Progress[PDF]: 13/40 - Adios que te vaya bien
+Progress[PDF]: 14/40 - El Explicao
+Progress[PDF]: 15/40 - Gatito del Tercer Milenio
+Progress[PDF]: 16/40 - Mataco Díaz (SA)
+Progress[PDF]: 17/40 - El Diablo de Humahuaca
+Progress[PDF]: 18/40 - Alma Misionera
+Progress[PDF]: 19/40 - Rendid a Yahvé
+Progress[PDF]: 20/40 - Arde La Ciudad
+Progress[PDF]: 21/40 - Canción para mi Muerte
+Progress[PDF]: 22/40 - El Che y los Rolling Stones
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Progress[PDF]: 23/40 - El Fantasma de Canterville
+Progress[PDF]: 24/40 - En el Muelle de San Blas
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose Mim
+Progress[PDF]: 25/40 - Loco un Poco
+Progress[PDF]: 26/40 - Me Gusta
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Cannot transpose La
+Progress[PDF]: 27/40 - Pasos al Costado
+Progress[PDF]: 28/40 - Tengo
+Progress[PDF]: 29/40 - Alma, Corazón y Vida
+Progress[PDF]: 30/40 - El Burrito Sabanero
+Progress[PDF]: 31/40 - La Peregrinación
+Progress[PDF]: 32/40 - Los Peces en el Río
+Progress[PDF]: 33/40 - Los Reyes Magos
+Progress[PDF]: 34/40 - Noche de Paz
+Progress[PDF]: 35/40 - Pastor de Pastores
+Progress[PDF]: 36/40 - Del Gaucho Guerrero (SA)
+Progress[PDF]: 37/40 - Mi Luna Cautiva
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Sol
+Progress[PDF]: 38/40 - De Mi Esperanza
+Progress[PDF]: 39/40 - Arplegios
+Progress[PDF]: 40/40 - Rasgueos
+ToC template not found: stdtoc.cho
+Processing song <builtin>...
+Parsers at start of <builtin>: *common latin
+Got transcoder for latin
+Processed song...
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose La
+Cannot transpose La
+Cannot transpose Sol
+Cannot transpose Sol
+ToC template not found: stdtoc.cho
+Processing song <builtin>...
+Parsers at start of <builtin>: *common latin
+Got transcoder for latin
+Processed song...
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Mim
+Cannot transpose Mim
+Cannot transpose La
+Cannot transpose La
+Cannot transpose Sol
+Cannot transpose Sol
+Progress[PDF(extra)]: 1/2 - ToC
+Progress[PDF(extra)]: 2/2 - Front matter
+Cannot transpose Sol
+Cannot transpose Mim
+Cannot transpose La
+Cannot transpose Sol
+Cannot transpose La
+Cannot transpose Sol
+Cannot transpose Sol
+Cannot transpose Mim
+Generated PDF...
